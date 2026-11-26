@@ -1,47 +1,11 @@
-Gerenciador de Cursos e Equipes
-Este é um sistema de gerenciamento básico desenvolvido em Java, utilizando Swing para a interface gráfica (GUI) e Maven para o gerenciamento de dependências. O projeto foi concebido para auxiliar um professor na organização de cursos de informática básica infantil, gerenciando desenvolvedores terceirizados, projetos (cursos) e equipes.
+# Gerenciador de Cursos e Equipes
 
-Requisitos e Funcionalidades
-O sistema atende aos seguintes requisitos iniciais:
+Exercício acadêmico em Java com interface gráfica Swing. A ideia é organizar os cadastros de usuários, cursos e equipes em uma aplicação de desktop. Foi realizado com apoio de IA durante a graduação.
 
-1. Cadastro de Usuários/Desenvolvedores (Usuario.java)
-Permite cadastrar desenvolvedores que atuarão no projeto.
+## O que está no código
 
-Campos: Nome Completo, CPF, E-mail, Cargo, Login, Senha.
+- Formulários de cadastro e tabelas para visualizar informações.
+- Coleções em memória usadas pela interface.
+- Configuração Maven com Java 17 no arquivo `Gerenciador/pom.xml`.
 
-Perfis Necessários (Requisito): Administrador da Plataforma, Gerente do Curso, Professor.
-
-2. Cadastro de Projetos/Cursos (Projeto.java)
-Permite registrar os cursos que serão desenvolvidos.
-
-Campos: Nome do Projeto/Curso, Descrição, Data de Início, Data de Término Prevista, Status (iniciado, em andamento, concluído, cancelado).
-
-Regra de Negócio (Requisito): Cada projeto deve ter um gerente do curso.
-
-3. Cadastro de Equipes (Equipe.java)
-Permite agrupar os usuários em equipes de trabalho.
-
-Campos: Nome da Equipe, Descrição, Membros (usuários vinculados).
-
-Regra de Negócio (Requisito): Uma equipe/professores pode atuar em vários projetos/cursos.
-
-4. Exibição de Dados (Novo Recurso GUI)
-Permite visualizar todos os Usuários, Projetos e Equipes cadastrados durante a sessão atual.
-
-Estrutura e Tecnologia
-O projeto foi construído com as seguintes tecnologias e estruturas:
-
-Linguagem: Java (JDK 17 ou superior)
-
-Gerenciador de Dependências: Maven
-
-Interface Gráfica: Swing
-
-Estrutura de Dados: ArrayList (para armazenamento temporário dos cadastros em memória).
-
-Classes Principais
-Classe	Descrição
-Usuario.java	Modelo de dados para armazenar informações de um usuário.
-Projeto.java	Modelo de dados para armazenar informações de um projeto/curso.
-Equipe.java	Modelo de dados para armazenar informações de uma equipe.
-GerenciadorGUI.java	Classe principal com o método main() que inicia a interface e toda a lógica de exibição, coleta e armazenamento dos dados.
+O ponto de entrada da interface é `br.com.gerenciador.GerenciadorGUI`, dentro de `Gerenciador/src/main/java/`. Trate o projeto como exercício acadêmico. Use dados fictícios na demonstração. A execução em ambiente limpo e as funcionalidades de autenticação e persistência precisam de validação antes de serem anunciadas.
